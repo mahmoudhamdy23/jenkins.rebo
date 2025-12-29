@@ -1,1 +1,1 @@
-#jenkins.rebo
+# jenkins.repo
